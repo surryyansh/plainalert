@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "PlainAlert — Plain-English error monitoring for founders",
+  description:
+    "When your app breaks, PlainAlert tells you in plain English — not a confusing stack trace. Get alerts via WhatsApp, Slack, or email.",
 };
 
 export default function RootLayout({
